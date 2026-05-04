@@ -1,0 +1,6 @@
+# Exclude local caches and artifacts from mobile build
+node_modules/
+.expo/
+.expo-shared/
+*.log
+buildlog*.txt
